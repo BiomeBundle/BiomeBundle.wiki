@@ -1,9 +1,9 @@
 ### Links
 
-* Reddit [sub](https://www.reddit.com/r/biomebundle/)
-* Biome Bundle [website](https://sites.google.com/site/biomebundle)
-* Terrain Control [wiki](https://github.com/MCTCP/TerrainControl/wiki)
-* Terrain Control [forums](http://forum.mctcp.com/)
+* [Reddit sub](https://www.reddit.com/r/biomebundle/)
+* [Biome Bundle website](https://sites.google.com/site/biomebundle)
+* [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
+* [Terrain Control forums](http://forum.mctcp.com/)
 * [Screenshots](http://imgur.com/a/yFdyv)
 
 ### Download
