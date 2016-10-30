@@ -10,7 +10,8 @@
 
 * [Installation Instructions](https://sites.google.com/site/biomebundle/downloads)
 
-* [Version 3.0 for 1.10.2](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2)
+* [Version 3 for Bukkit 1.10](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle(v3)-1.10)
+* [Version 2 for Bukkit 1.10](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2)
 
 ### Maintainers
 
