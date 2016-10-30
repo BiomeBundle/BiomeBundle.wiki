@@ -4,6 +4,12 @@
 * Terrain Control [wiki](https://github.com/MCTCP/TerrainControl/wiki)
 * Terrain Control [forums](http://forum.mctcp.com/)
 
+### Download
+
+* [Installation Instructions](https://sites.google.com/site/biomebundle/downloads)
+
+* [Version 3.0 for 1.10.2](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2)
+
 ### Maintainers
 
 * [MCPitman](https://github.com/MCPitman)
