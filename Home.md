@@ -1,6 +1,6 @@
 Welcome to the Biome Bundle wiki!
 
-# ******************_Version 4 of Biome Bundle for Forge 1.10.2 is now released!_******************
+# ******_Version 4 of Biome Bundle for Forge 1.10.2 is now available!_******
 
 Biome Bundle is a set of configuration and structure files created to work with Terrain Control.
 
