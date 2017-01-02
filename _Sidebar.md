@@ -5,6 +5,7 @@
 * [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
 * [Terrain Control forums](http://forum.mctcp.com/)
 * [Screenshots](http://imgur.com/a/FKTTC#xDxGxdA)
+* [Chunky Renders](http://imgur.com/a/ntm4A#YtDraMh)
 
 ## Download
 
