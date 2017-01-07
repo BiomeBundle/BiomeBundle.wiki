@@ -14,7 +14,7 @@ _Terrain Control_
 
 **[Installation Instructions](https://sites.google.com/site/biomebundle/downloads)**
 
-## **Current Version**
+# **_Current Version_**
 * [Version 4 for Forge 1.10.2](https://github.com/BiomeBundle/BiomeBundle/releases/tag/4.1)
 * [Version 4 for Bukkit 1.10.2](https://github.com/BiomeBundle/BiomeBundle/releases/tag/4)
 
