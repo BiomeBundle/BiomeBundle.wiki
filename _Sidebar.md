@@ -1,13 +1,14 @@
 ## Links
 
-* [Reddit sub](https://www.reddit.com/r/biomebundle/)
 * [Biome Bundle website](https://sites.google.com/site/biomebundle)
+* [Reddit sub](https://www.reddit.com/r/biomebundle/)
+* [Media](https://github.com/BiomeBundle/BiomeBundle/wiki/Media)
+* [FAQ](https://github.com/BiomeBundle/BiomeBundle/wiki/FAQ)
+
+# Terrain Control
 * [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
 * [Terrain Control forums](http://forum.mctcp.com/)
-* [Screenshots](http://imgur.com/a/FKTTC#xDxGxdA)
-* [Chunky Renders](http://imgur.com/a/ntm4A#YtDraMh)
-* [Youtube showcase by iskall85](https://www.youtube.com/watch?v=gZIvKAQR7SE)
-* [FAQ](https://github.com/BiomeBundle/BiomeBundle/wiki/FAQ)
+
 
 ## Download
 
