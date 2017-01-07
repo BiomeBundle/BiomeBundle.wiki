@@ -21,7 +21,7 @@
 * [Version 3 for Bukkit 1.10](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle(v3)-1.10)
 * [Version 2 for Bukkit 1.10](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2)
 
-## Maintainers
+## Authors
 
 * [MCPitman](https://github.com/MCPitman)
 * [LordSmellyPants](https://github.com/LordSmellyPants)
