@@ -9,7 +9,6 @@
 * [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
 * [Terrain Control forums](http://forum.mctcp.com/)
 
-
 ## **Download**
 
 **[Installation Instructions](https://sites.google.com/site/biomebundle/downloads)**
