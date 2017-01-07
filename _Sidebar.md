@@ -5,7 +5,7 @@
 * [Media](https://github.com/BiomeBundle/BiomeBundle/wiki/Media)
 * [FAQ](https://github.com/BiomeBundle/BiomeBundle/wiki/FAQ)
 
-_Terrain Control_
+### _Terrain Control_
 * [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
 * [Terrain Control forums](http://forum.mctcp.com/)
 
