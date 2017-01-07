@@ -1,8 +1,6 @@
 Welcome to the Biome Bundle wiki!
 
-### ******_Version 4 of Biome Bundle for Forge 1.10.2 is now available!_******
-
-For a quick view of the latest version of Biome Bundle check out this [showcase](https://www.youtube.com/watch?v=gZIvKAQR7SE) courtesy of iskall85
+[https://i.imgur.com/5uotWvI.jpg](https://i.imgur.com/5uotWvI.jpg)
 
 Biome Bundle is a completely custom world generator containing a huge pack of hundreds of original biomes, complete with hundreds of custom trees, rocks, caves, dungeons and much, much more
 
