@@ -1,7 +1,5 @@
 Welcome to the Biome Bundle wiki!
 
-![https://i.imgur.com/5uotWvI.jpg](https://i.imgur.com/5uotWvI.jpg)
-
 Biome Bundle is a completely custom world generator containing a huge pack of hundreds of original biomes, complete with hundreds of custom trees, rocks, caves, dungeons and much, much more
 
 Each world you generate will be utterly unique, with a huge amount of variety between world seeds. Biome Bundle overhauls world generation to combine both realistic and fantasy  landscapes while remaining as true to the vanilla Minecraft 'feel' as possible
