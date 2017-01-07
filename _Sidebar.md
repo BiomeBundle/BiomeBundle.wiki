@@ -1,4 +1,4 @@
-**## Links**
+## **Links**
 
 * [Biome Bundle website](https://sites.google.com/site/biomebundle)
 * [Reddit sub](https://www.reddit.com/r/biomebundle/)
@@ -10,11 +10,11 @@ _Terrain Control_
 * [Terrain Control forums](http://forum.mctcp.com/)
 
 
-**## Download**
+## **Download**
 
 **[Installation Instructions](https://sites.google.com/site/biomebundle/downloads)**
 
-**### Current Version**
+## **Current Version**
 * [Version 4 for Forge 1.10.2](https://github.com/BiomeBundle/BiomeBundle/releases/tag/4.1)
 * [Version 4 for Bukkit 1.10.2](https://github.com/BiomeBundle/BiomeBundle/releases/tag/4)
 
@@ -22,7 +22,7 @@ _Terrain Control_
 * [Version 3 for Bukkit 1.10](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle(v3)-1.10)
 * [Version 2 for Bukkit 1.10](https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2)
 
-**## Authors**
+## **Authors**
 
 * [MCPitman](https://github.com/MCPitman)
 * [LordSmellyPants](https://github.com/LordSmellyPants)
