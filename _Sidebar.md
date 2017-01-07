@@ -25,3 +25,4 @@
 
 * [MCPitman](https://github.com/MCPitman)
 * [LordSmellyPants](https://github.com/LordSmellyPants)
+* [Other Credits](https://sites.google.com/site/biomebundle/credits)
