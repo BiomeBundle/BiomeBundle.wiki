@@ -1,4 +1,4 @@
-Check out the media page on the [Biome Bundle website](https://sites.google.com/site/biomebundle/media) as well as some nice videos and images listed belowl
+Check out the media page on the [Biome Bundle website](https://sites.google.com/site/biomebundle/media) as well as some nice videos and images listed below
 
 ### Videos
 
