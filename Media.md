@@ -1,3 +1,5 @@
+Check out the media page on the [Biome Bundle website](https://sites.google.com/site/biomebundle/media) as well as some nice videos and images listed belowl
+
 ### Videos
 
 * [Showcase by iskall85](https://www.youtube.com/watch?v=gZIvKAQR7SE)
