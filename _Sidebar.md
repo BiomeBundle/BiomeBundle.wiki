@@ -1,11 +1,11 @@
 ## **Links**
 
- [Biome Bundle website](https://sites.google.com/site/biomebundle)
- [Reddit sub](https://www.reddit.com/r/biomebundle/)
- [Media](https://github.com/BiomeBundle/BiomeBundle/wiki/Media)
- [FAQ](https://github.com/BiomeBundle/BiomeBundle/wiki/FAQ)
- [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
- [Terrain Control forums](http://forum.mctcp.com/)
+  [Biome Bundle website](https://sites.google.com/site/biomebundle)
+  [Reddit sub](https://www.reddit.com/r/biomebundle/)
+  [Media](https://github.com/BiomeBundle/BiomeBundle/wiki/Media)
+  [FAQ](https://github.com/BiomeBundle/BiomeBundle/wiki/FAQ)
+  [Terrain Control wiki](https://github.com/MCTCP/TerrainControl/wiki)
+  [Terrain Control forums](http://forum.mctcp.com/)
 
 ## **Download**
 
