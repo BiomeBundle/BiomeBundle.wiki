@@ -1,8 +1,6 @@
-* [Terrain](#Terrain)
-* [Ore Generation](#Ore Generation)
-* [Objects](#Objects)
-* [Structures](#Structures)
-* [Mobs](#Mobs)
+
+
+
 
 ## Terrain
 
