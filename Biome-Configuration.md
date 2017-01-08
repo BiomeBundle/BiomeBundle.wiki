@@ -1,8 +1,11 @@
-# Terrain
+Terrain
 
-# Ore Generation
 
-# Objects
+## Terrain
+
+## Ore Generation
+
+## Objects
 Vanilla objects
 
 Trees
@@ -11,13 +14,13 @@ Caves and caverns
 Lakes
 Meteorites
 
-# Structures
+## Structures
 
 Ruins
 Dungeons
 Heads
 
-# Branching Structures/objects
+## Branching Structures/objects
 
 Stronghold
 Villages
@@ -25,5 +28,5 @@ Ruined villages
 Castle
 Gravel ores (inspired by Tinkers gravelores)
 
-# Mobs
+## Mobs
 
