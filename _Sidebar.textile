@@ -12,13 +12,14 @@
 **"Installation Instructions":https://sites.google.com/site/biomebundle/downloads**
 
 **Current Version**
-
-"Version 4 for Forge 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/4.1
-"Version 4 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/4
+"Version 4.1 for Forge 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Forge4.1
+"Version 4 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukkit4.1
 
 _Old Versions_
 "Version 3 for Bukkit 1.10":https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle(v3)-1.10
 "Version 2 for Bukkit 1.10":https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2
+"Version 4 for Forge 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/4.1
+"Version 4 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/4
 
 **Authors**
 
