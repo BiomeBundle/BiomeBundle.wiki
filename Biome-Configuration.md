@@ -18,12 +18,12 @@ Certain 'natural structures' also can contain ores e.g. small amounts of gold in
 
 These are the basic amounts of ore across most biomes:
 
-Ore(COAL_ORE,17,20,100.0,0,128,STONE)
-Ore(IRON_ORE,9,20,100.0,0,64,STONE)
-Ore(GOLD_ORE,9,2,100.0,0,32,STONE)
-Ore(REDSTONE_ORE,8,8,100.0,0,16,STONE)
-Ore(DIAMOND_ORE,8,1,100.0,0,16,STONE)
-Ore(LAPIS_ORE,7,1,100.0,0,16,STONE) 
+Ore(COAL_ORE,17,20,100.0,0,128,STONE)  
+Ore(IRON_ORE,9,20,100.0,0,64,STONE)  
+Ore(GOLD_ORE,9,2,100.0,0,32,STONE)  
+Ore(REDSTONE_ORE,8,8,100.0,0,16,STONE)  
+Ore(DIAMOND_ORE,8,1,100.0,0,16,STONE)  
+Ore(LAPIS_ORE,7,1,100.0,0,16,STONE)  
 
 
 ## Objects
