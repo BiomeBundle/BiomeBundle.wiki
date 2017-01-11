@@ -4,7 +4,7 @@ In addition there has been some good questions and answers on the subreddit;
 
 * [How do I change all ore to be vanilla?](https://www.reddit.com/r/biomebundle/comments/5lxara/how_do_i_change_ore_generation_to_be_vanilla_in/)
 
-###  These are the basic amounts of ore across most biomes:
+**These are the basic amounts of ore across most biomes:**
 
 Ore(COAL_ORE,17,20,100.0,0,128,STONE)
 Ore(IRON_ORE,9,20,100.0,0,64,STONE)
