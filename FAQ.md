@@ -6,14 +6,12 @@ In addition there has been some good questions and answers on the subreddit;
 
 **These are the basic amounts of ore across most biomes:**
 
-Ore(COAL_ORE,17,20,100.0,0,128,STONE)
-
-Ore(IRON_ORE,9,20,100.0,0,64,STONE)
-
-Ore(GOLD_ORE,9,2,100.0,0,32,STONE)
-Ore(REDSTONE_ORE,8,8,100.0,0,16,STONE)
-Ore(DIAMOND_ORE,8,1,100.0,0,16,STONE)
-Ore(LAPIS_ORE,7,1,100.0,0,16,STONE)
+* Ore(COAL_ORE,17,20,100.0,0,128,STONE)
+* Ore(IRON_ORE,9,20,100.0,0,64,STONE)
+* Ore(GOLD_ORE,9,2,100.0,0,32,STONE)
+* Ore(REDSTONE_ORE,8,8,100.0,0,16,STONE)
+* Ore(DIAMOND_ORE,8,1,100.0,0,16,STONE)
+* Ore(LAPIS_ORE,7,1,100.0,0,16,STONE)
 
 
 * [The mod only takes affect if you name your world 'world.' Will that be changed?](https://www.reddit.com/r/biomebundle/comments/5m1pza/apparently_the_mod_only_takes_affect_if_you_name/)
