@@ -1,0 +1,34 @@
+### Forge 1.10.2 (Single Player)
+
+1. Download and install the latest recommended forge for 1.10.2 and run Minecraft once to make sure everything works.
+
+2. Download Biome Bundle from the link above and put the .jar (along with the OpenTerrainGenerator .jar) in the .minecraft/mods folder.
+
+3. Now that everything is installed you can create a new world, simply choose 'Biome Bundle' on the normal world creation screen.
+
+
+### Forge 1.10.2 (Server)
+
+1. Ensure Forge is installed on the server and that both Biome Bundle and Open Terrain Generator's .jar files are in the mods folder inside the server directory.
+2. Go to the server.properties file and set level-type to OTG and ensure level-name is set to Biome Bundle.
+
+If you have already generated any chunks with vanilla or other world settings, delete the level.dat of your main world to get one with the correct level type. 
+
+
+### CraftBukkit, Spigot and Cauldron servers (1.10.2)
+
+Tutorial for setting up a Spigot server here.
+1. Set up the server in the normal way.
+2. Download and put the Open Terrain Generator .jar into the server's plugins folder.
+3. Run the server once to create the /plugins/OpenTerrainGenerator folder (delete the world afterwards).
+4. Download Biome Bundle from the github link here and put the Biome Bundle folder into your /plugins/OpenTerrainGenerator folder.
+
+After you have installed it, you must then activate it for your world. If you don't have a multiworld management plugin like Multiverse, add the following to your bukkit.yml to enable Open Terrain Generator and Biome Bundle for the default world:
+
+worlds:
+
+  Biome Bundle:
+
+    generator: OpenTerrainGenerator
+Other Tips
+OTG doesn't require your players to have the singleplayer (forge) version installed (meaning vanilla clients can connect), but they will get some more features if they have it. (See FAQ for more details).
