@@ -22,8 +22,10 @@ _Old Versions_
 "Version 4.1 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukkit4.1
 "Version 3 for Bukkit 1.10":https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle(v3)-1.10
 "Version 2 for Bukkit 1.10":https://github.com/BiomeBundle/BiomeBundle/releases/tag/BiomeBundle3.0-1.10.2
-"Version 4 for Forge 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/4.1
-"Version 4 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/4
+"Version 2 for Bukkit 1.9":https://sites.google.com/site/biomebundle/filecabinet/BBundle%20for%201.9%20Bukkit%20%28v2%29.zip
+"Version 2 for 1.7.10":https://sites.google.com/site/biomebundle/filecabinet/Biome%20Bundle%201.7.10%20Beta%202.1.zip
+
+
 
 **Authors**
 
