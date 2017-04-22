@@ -12,7 +12,7 @@
 
 **Download**
 
-**"Installation Instructions":https://sites.google.com/site/biomebundle/downloads**
+**"Installation Instructions":https://github.com/BiomeBundle/BiomeBundle/wiki/Installation-Instructions**
 
 **Current Version**
 
