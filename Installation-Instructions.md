@@ -25,11 +25,11 @@ Tutorial for setting up a Spigot server here.
 
 After you have installed it, you must then activate it for your world. If you don't have a multiworld management plugin like Multiverse, add the following to your bukkit.yml to enable Open Terrain Generator and Biome Bundle for the default world:
 ***
-worlds:
+   worlds:
 
-  Biome Bundle:
+     Biome Bundle:
 
-    generator: OpenTerrainGenerator
+       generator: OpenTerrainGenerator
 ***
 
 Other Tips
