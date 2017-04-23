@@ -13,8 +13,6 @@ Ore(REDSTONE_ORE,8,8,100.0,0,16,STONE)
 Ore(DIAMOND_ORE,8,1,100.0,0,16,STONE)  
 Ore(LAPIS_ORE,7,1,100.0,0,16,STONE)  
 
-
-* [The mod only takes affect if you name your world 'world.' Will that be changed?](https://www.reddit.com/r/biomebundle/comments/5m1pza/apparently_the_mod_only_takes_affect_if_you_name/)
 * [Various questions about how custom/vanilla structures spawn](https://www.reddit.com/r/Minecraft/comments/5lnce4/what_minecraft_looks_like_with_400_biomes_and/dbxajzp/?context=3)
 
 Please check out the [FAQ Page on the Biome Bundle website](https://sites.google.com/site/biomebundle/faq) before posting bug reports, you may find the solution. 
