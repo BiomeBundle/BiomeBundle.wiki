@@ -12,5 +12,6 @@ Biome Bundle has been created using Open Terrain Generator ([Required](https://w
     Custom ore generation
     Custom mob spawn rules (in select biomes)
 
+**# The latest installing instructions can be found [here.](https://github.com/BiomeBundle/BiomeBundle/wiki/Installation-Instructions)**
 
 ![](https://i.imgur.com/5uotWvI.jpg)
