@@ -16,6 +16,8 @@
 
 **Current Version**
 
+"Version 5 for Forge 1.10.2":https://minecraft.curseforge.com/projects/biome-bundle
+"Version 5 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukkit5.0
 
 _Old Versions_
 "Version 4.1 for Forge 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Forge4.1
