@@ -20,7 +20,7 @@ If you have already generated any chunks with vanilla or other world settings, d
 Tutorial for setting up a Spigot server [here](http://minecraft.gamepedia.com/Tutorials/Setting_up_a_Spigot_server).
 1. Set up the server in the normal way.
 2. Download and put the [Open Terrain Generator .jar](https://minecraft.curseforge.com/projects/open-terrain-generator) into the server's plugins folder.
-3. Run the server once to create the /plugins/OpenTerrainGenerator folder (delete the world afterwards).
+3. Run the server once to create the /plugins/OpenTerrainGenerator/worlds folder (delete the world afterwards).
 4. Download Biome Bundle from the github link [here](https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukkit5.0) and put the Biome Bundle folder into your /plugins/OpenTerrainGenerator folder.
 
 After you have installed it, you must then activate it for your world. If you don't have a multiworld management plugin like Multiverse, add the following to your bukkit.yml to enable Open Terrain Generator and Biome Bundle for the default world:
