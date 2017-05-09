@@ -27,15 +27,15 @@ Tutorial for setting up a Spigot server [here](http://minecraft.gamepedia.com/Tu
 
 4. Download Biome Bundle from the github link here and put the Biome Bundle folder into your /plugins/OpenTerrainGenerator/worlds folder.
 
-5. Go to the server.properties file and ensure level-name is set to Biome Bundle
+5. Go to the server.properties file and ensure **level-name** is set to **Biome Bundle**
 
 6. Add the following to your bukkit.yml to enable Open Terrain Generator and Biome Bundle for the default world:
 ***
-      worlds:
+**      worlds:**
 
-        Biome Bundle:
+        **Biome Bundle:**
 
-          generator: OpenTerrainGenerator
+          **generator: OpenTerrainGenerator**
 ***
 
 Other Tips
