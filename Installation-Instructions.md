@@ -10,6 +10,7 @@
 ### Forge 1.10.2 (Server)
 
 1. Ensure Forge is installed on the server and that both Biome Bundle and Open Terrain Generator's .jar files are in the mods folder inside the server directory.
+
 2. Go to the server.properties file and set level-type to OTG and ensure level-name is set to Biome Bundle.
 
 If you have already generated any chunks with vanilla or other world settings, delete the level.dat of your main world to get one with the correct level type. 
