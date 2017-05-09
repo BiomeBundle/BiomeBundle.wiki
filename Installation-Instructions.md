@@ -32,11 +32,11 @@ Tutorial for setting up a Spigot server [here](http://minecraft.gamepedia.com/Tu
 6. Add the following to your bukkit.yml to enable Open Terrain Generator and Biome Bundle for the default world:
 ***
 
-     **worlds:**
+     worlds:
 
-       **Biome Bundle:**
+       Biome Bundle:
 
-         **generator: OpenTerrainGenerator**
+         generator: OpenTerrainGenerator
 
 ***
 
