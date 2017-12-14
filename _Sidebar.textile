@@ -15,11 +15,13 @@
 **"Installation Instructions":https://github.com/BiomeBundle/BiomeBundle/wiki/Installation-Instructions**
 
 **Current Version**
-"Version 5.1 for Forge 1.11.2":https://minecraft.curseforge.com/projects/biome-bundle/files
-"Version 5.1 for Bukkit 1.11.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukket5.1
+"Version 6.1 for Forge 1.12.2":https://minecraft.curseforge.com/projects/biome-bundle/files
+"Version 6.1 for Bukkit 1.12.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukket6.1
 
 
 _Old Versions_
+"Version 5.1 for Forge 1.11.2":https://minecraft.curseforge.com/projects/biome-bundle/files
+"Version 5.1 for Bukkit 1.11.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukket5.1
 "Version 5.1 for Forge 1.10.2":https://minecraft.curseforge.com/projects/biome-bundle/files
 "Version 5.1 for Bukkit 1.10.2":https://github.com/BiomeBundle/BiomeBundle/releases/tag/Bukkit5.1-1.10
 "Version 5 for Forge 1.10.2":https://minecraft.curseforge.com/projects/biome-bundle
