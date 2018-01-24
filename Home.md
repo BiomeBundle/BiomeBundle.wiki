@@ -1,4 +1,4 @@
-Biome Bundle has now been updated to 1.11.2!
+Biome Bundle has now been updated to 1.12.2!
 
 
 Biome Bundle is a completely custom world generator containing a huge pack of over 400 original biomes with over 2000 structures including custom trees, rocks, caves, dungeons, villages and much more.
